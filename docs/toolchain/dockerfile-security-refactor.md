@@ -280,7 +280,7 @@ ARG AWSCLI_VERSION=2.36.27
 ARG PYTHON_FULL_VERSION=3.13.15
 ARG NODE_VERSION=22.23.2          # nodejs.org tarball (NodeSource apt is stale)
 ARG PLAYWRIGHT_VERSION=1.60.0     # resolves Chromium apt deps only
-ARG ACTIONS_RUNNER_BASE=ghcr.io/actions/actions-runner:2.338.2
+ARG ACTIONS_RUNNER_BASE=ghcr.io/actions/actions-runner:2.339.0
 ```
 
 `docker/Dockerfile.custom-runner` is the source of truth; this excerpt is a
